@@ -1,0 +1,17 @@
+# ReevoAI Vulnerability Disclosure Policy
+
+# Contact information for reporting security vulnerabilities
+Contact: mailto:security@reevo.ai
+
+# Our preferred languages for communication
+Preferred-Languages: en
+
+# Link to our formal security policy on GitHub
+Policy: https://github.com/ReevoAI/.github/blob/main/README.md
+
+# The canonical URI where this file is permanently hosted
+Canonical: https://reevo.ai/.well-known/security.txt
+
+# The date and time when the content of this file should be considered stale
+# Note: You must update this date at least once a year to remain compliant with RFC 9116
+Expires: 2027-07-13T00:00:00.000Z
